@@ -4,13 +4,15 @@
 
 I work across experimental chemistry, molecular simulations and data-driven materials research. I am currently CTO at Helios Science and Technology, where I focus on metal–organic framework (MOF) synthesis, experimental optimization, and reproducible laboratory-scale processes.
 
-## 🧬 Featured Project — Collective Variable Discovery
+## 🧬 Featured Project — [Collective Variable Discovery](https://github.com/ilkerdvcx/collective-variable-discovery)
 
-How can we tell whether a single reaction coordinate captures the difference between two molecular states?
+[![Scientific Python tests](https://github.com/ilkerdvcx/collective-variable-discovery/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ilkerdvcx/collective-variable-discovery/actions/workflows/tests.yml)
 
-I developed a Python workflow that extracts distances and angles from molecular dynamics trajectories with MDTraj and uses spectral gap optimization (SGOOP) to compare combinations of these descriptors.
+Can a single reaction coordinate distinguish two molecular states? I built a Python workflow that extracts distances and angles from molecular dynamics trajectories with MDTraj and compares combinations of these descriptors using spectral gap optimization (SGOOP).
 
-Two interactive Jupyter notebooks explore this question with synthetic data. One compares sampled free energies with an exact two-state model. The other tests how the choice of histogram bins affects which reaction coordinate scores highest. GitHub Actions runs the numerical tests and executes both notebooks.
+[![Synthetic two-state free energy landscape and a comparison of the sampled projection with the exact model](https://raw.githubusercontent.com/ilkerdvcx/collective-variable-discovery/main/docs/figures/landscape.png)](https://github.com/ilkerdvcx/collective-variable-discovery/blob/main/notebooks/01_landscape.ipynb)
+
+Explore the synthetic model in JupyterLab. [Rotate the projection](https://github.com/ilkerdvcx/collective-variable-discovery/blob/main/notebooks/01_landscape.ipynb) to see when the two states overlap, or [change the bin count](https://github.com/ilkerdvcx/collective-variable-discovery/blob/main/notebooks/02_projection.ipynb) to see how it affects the highest-scoring direction.
 
 ## 🔬 Research & Technical Expertise
 - **Materials & R&D:** MOF synthesis; solvothermal and hydrothermal chemistry; experimental optimization; laboratory-scale process development and scale-up; SOPs and reproducibility.
