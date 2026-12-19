@@ -4,6 +4,14 @@
 
 I work across experimental chemistry, molecular simulations and data-driven materials research. I am currently CTO at Helios Science and Technology, where I focus on metal–organic framework (MOF) synthesis, experimental optimization, and reproducible laboratory-scale processes.
 
+## 🧬 Featured Project — Collective Variable Discovery
+
+How can we tell whether a single reaction coordinate captures the difference between two molecular states?
+
+I developed a Python workflow that extracts distances and angles from molecular dynamics trajectories with MDTraj and uses spectral gap optimization (SGOOP) to compare combinations of these descriptors.
+
+Two interactive Jupyter notebooks explore this question with synthetic data. One compares sampled free energies with an exact two-state model. The other tests how the choice of histogram bins affects which reaction coordinate scores highest. GitHub Actions runs the numerical tests and executes both notebooks.
+
 ## 🔬 Research & Technical Expertise
 - **Materials & R&D:** MOF synthesis; solvothermal and hydrothermal chemistry; experimental optimization; laboratory-scale process development and scale-up; SOPs and reproducibility.
 - **Materials characterization:** FTIR and UV–Vis; interpretation of PXRD, SEM, and BET results.
